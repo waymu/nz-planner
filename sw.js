@@ -5,9 +5,9 @@
    GALLERY keeps the gallery pictures someone has looked at, for offline: Commons only, because only
    a CORS response can be checked (an opaque one could be an error page, and costs ~7 MB of quota each),
    least recently used out first past GMAX. */
-const SHELL = 'nzp-shell-v23';
+const SHELL = 'nzp-shell-v24';
 /* The data cache is renamed with every SHELL bump, so a deploy never serves last build's plans.json. */
-const DATA = 'nzp-data-v23';
+const DATA = 'nzp-data-v24';
 const MEDIA = 'nzp-media';     // photos: a changed photo gets a new filename, so this name never changes
 const GALLERY = 'nzp-gallery', GMAX = 300;
 /* vendor/maplibre (the map engine, ~450 KB gz) is not pre-cached: it loads when the map first draws and

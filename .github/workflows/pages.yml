@@ -1,5 +1,5 @@
 # Deploys the planner to GitHub Pages from an explicit file list (tools/dist.sh), after the parser
-# tests and the itinerary checker pass. https://huangwaylon.github.io/nz-planner/
+# tests and the itinerary checker pass. https://waymu.github.io/nz-planner/
 name: Deploy to GitHub Pages
 
 on:

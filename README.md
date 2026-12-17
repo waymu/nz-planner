@@ -1,7 +1,7 @@
 # NZ Planner
 
 A proof-of-concept trip planner for the New Zealand book of
-[travel-plans](https://github.com/huangwaylon/travel-plans): candidate places on a MapLibre map of OpenStreetMap,
+`travel-plans` (the sibling repo `../travel-plans`): candidate places on a MapLibre map of OpenStreetMap,
 preset versions of the trip, drag or tap to rearrange a day, and live times between stops. It
 is built to fold into that book as one more tab; see [docs/FOLD.md](docs/FOLD.md).
 
